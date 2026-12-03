@@ -20,7 +20,7 @@
 </head>
 <body>
   <h1>Privacy Policy for BudgetCents</h1>
-  <p><strong>Effective date:</strong> December 1, 2026</p>
+  <p><strong>Effective date:</strong> December 2, 2026</p>
 
   <p>
     BudgetCents ("the app") is designed so that your financial data stays yours.
@@ -29,20 +29,30 @@
 
   <h2>Data Collection</h2>
   <p>
-    BudgetCents does not collect, transmit, or have access to any of your personal
-    or financial data. The developer does not operate any servers that receive
-    your data, and the app does not include any analytics, advertising, or
-    tracking software development kits (SDKs).
+    BudgetCents does not operate its own servers and does not actively collect
+    your data for any purpose. The app does not include any analytics,
+    advertising, or tracking software development kits (SDKs). Any budget
+    data you enter is stored locally on your device, and optionally synced via
+    Apple CloudKit as described below.
   </p>
 
   <h2>iCloud Sync</h2>
   <p>
-    If you enable iCloud sync, the budgets, transactions, and other data you
-    create in the app are stored in your personal iCloud account using Apple's
-    CloudKit framework. This data is encrypted and managed entirely by Apple
-    under your own iCloud account &mdash; the developer of BudgetCents cannot
-    access, view, or retrieve this data at any time. For details on how Apple
-    protects data stored in iCloud, see Apple's own
+    If you choose to sync data across devices (for example, to share one
+    household's budget between two phones), the app generates a private
+    "household code" and stores your budget data in a record addressed by
+    that code in Apple CloudKit. This lets any device that enters the same
+    household code read and write that shared record.
+  </p>
+  <p>
+    This data is stored in CloudKit's public database rather than your
+    personal, private iCloud storage. The developer does not actively access,
+    view, sell, or share this data, and it is not visible to other users of
+    the app unless they are given your household code. However, because it
+    resides in the public database, it is not end-to-end encrypted the way
+    data in your personal iCloud account is, and the developer has the
+    technical ability to access records via Apple's CloudKit Dashboard.
+    For details on how Apple secures data stored with CloudKit, see Apple's
     <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>.
   </p>
 
